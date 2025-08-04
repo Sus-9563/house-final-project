@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <!-- fontawesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/fontawesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/regular.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/solid.min.css">
+
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/> -->
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./bootstrap-5.3.7-dist/js/bootstrap.min.js">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Font Awesome (for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- aos animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- css link -->
+  <link rel="stylesheet" href="./css/home.css">
+</head>
+
+<body>
+
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light  py-3">
+    <div class="container">
+      <div class="nav-div bg-white">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"  data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+  <span class="navbar-toggler-icon"></span>
+</button> -->
+        <div class="collapse navbar-collapse justify-content-between" id="navbarContent">
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          </ul>
+          <!-- Logo -->
+          <a class="navbar-brand mx-2" href="index.html">
+            <img src="./images/nav-logo.....png" alt="Logo" style="height: 40px;">
+          </a>
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+            <li class="nav-item"><a class="btn btn-login" href="login.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <div class="container">
+      <div class="banner-content">
+        <h1 class="display-5 fw-bold mb-3 text-uppercase banner-head aos-init " data-aos=fade-down
+          data-aos-easing="linear" data-aos-duration="2000">
+          Perfect Platform For Buying Or Renting <span>Houses, Flats, And Villas</span>
+        </h1>
+        <p class="lead mb-4 aos-init" data-aos="flip-left" data-aos-easing="linear" data-aos-duration="2500">Search thousands of homes and rental properties with ease</p>
+
+
+
+        <!-- Overlay Form Box -->
+        <div
+          class=" overlay-from-box position-absolute start-50 translate-middle-x  w-75 bg-white shadow-lg rounded-4 p-4">
+          <form class="row g-3 align-items-end" id="property-search-form">
+
+            <!-- Left Column (2 dropdowns) -->
+            <div class="col-12 col-md-2">
+              <select class="form-select mb-2" id="listing-type">
+                <option>Rent</option>
+                <option>Buy</option>
+              </select>
+
+              <select class="form-select" id="price-range">
+                <option>$500 - $1500</option>
+                <option>$1500 - $3000</option>
+              </select>
+            </div>
+
+            <!-- Middle Column (location input + range) -->
+            <div class="col-12 col-md-5">
+              <input type="text" class="form-control mb-2" id="location-input" placeholder="Enter location">
+
+
+              <input type="range" class="form-range" min="1000" max="20000" step="500" id="budget-slider">
+              <div class="d-flex justify-content-between small text-muted">
+                <span id="budget-min">$1,000</span>
+                <span id="budget-max">$20,000</span>
+              </div>
+            </div>
+
+            <!-- Right Column (2 dropdowns + button) -->
+            <div class="col-12 col-md-3">
+
+              <select class="form-select mb-2" id="property-type">
+                <option>House</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+              </select>
+
+              <select class="form-select mb-2" id="rooms">
+                <option>1 Room</option>
+                <option>2 Rooms</option>
+                <option>3+ Rooms</option>
+              </select>
+
+              <button type="submit" class="btn btn-primary w-100 rounded-pill">Search</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+
+    <!-- Explore peoperty Types -->
+    <section class="property-types ">
+      <div class="container text-center">
+        <h3 class="mb-5">Explore Property Types</h3>
+        <div class="row justify-content-center g-4">
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="property-card">
+              <i class="bi bi-buildings"></i>
+              <h5>Commercial</h5>
+              <p>6 Properties</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="property-card">
+              <i class="bi bi-house-door-fill"></i>
+              <h5>Residential</h5>
+              <p>6 Properties</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="property-card">
+              <i class="bi bi-house-heart"></i>
+              <h5>Villa</h5>
+              <p>6 Properties</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="property-card">
+              <i class="bi bi-building"></i>
+              <h5>Apartment</h5>
+              <p>6 Properties</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div class="property-card">
+              <i class="bi bi-house-gear"></i>
+              <h5>Warehouse</h5>
+              <p>6 Properties</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- about section -->
+    <section class="about-sec sec-padding ">
+      <div class="container">
+        <div class="main-about">
+          <div class="child-about aboutgap1">
+            <div class="about-img">
+              <div class="about-2">
+                <figure><img src="./images/abt-top-image.png" alt=""></figure>
+              </div>
+              <div class="about-1">
+                <figure><img src="./images/abt-btm-image.png" alt=""></figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="child-about aboutgap2 ">
+
+            <div class=" right-content">
+              <h6 class="about-head">About Us</h6>
+              <h3 class="abt-subhead">Welcome To VeroSpace, Your Trusted Real Estate Expert.</h3>
+              <p class="abt-para">
+                We believe real estate is more than transactions—it’s about people, relationships,
+                and the moments that turn a house into a home. That’s why we’re here to support
+                you like a trusted friend, every step of the way.
+              </p>
+
+              <div class=" stats-box">
+                <div class=" stat">
+                  <h3>
+                    <span> <i class="fa-solid fa-face-smile abt-icon"></i></span>
+                    15K+
+                  </h3>
+                  <p>TRUSTED CUSTOMER</p>
+                </div>
+                <div class=" stat">
+                  <h3>
+                    <span><i class="fa-solid fa-house abt-icon"></i></span>
+                    20K+
+                  </h3>
+                  <p>HOUSES SOLD</p>
+                </div>
+                <div class=" stat">
+                  <h3>
+                    <span> <i class="fa-solid fa-building abt-icon"></i></span>
+                    70K+
+                  </h3>
+                  <p>PROPERTY LISTED</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Recently Added -->
+    <section class="recently-added-section">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header d-flex justify-content-between align-items-center flex-wrap">
+          <div>
+            <p class="text-muted mb-2 recently-add">Recently Added</p>
+            <h2 class="section-title">Explore Our Newly Listed Properties</h2>
+          </div>
+          <a href="#" class="view-all-btn">
+            ALL LISTING
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Property Carousel -->
+        <div id="propertyCarousel" class="carousel slide recently-added-carousel" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- ---------------Slide 1-------------- -->
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card fade-in">
+                    <img src="./images/property-1.png" alt="Sobha Heartland" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Sobha Heartland</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Barlin,Germany</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card fade-in">
+                    <img src="./images/property-2.png" alt="Hillside Haven" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Hillside Haven</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Geona,Italy</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card fade-in">
+                    <img src="./images/property-3.png" alt="Island Paradise Villa" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Island Paradise Villa</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Paris,France</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card fade-in">
+                    <img src="./images/property-4.png" alt="Emerald Coast Residency" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Emerald Coast Residency</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lyon,France</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!------------------------------ Slide 2---------------------------->
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-1.png" alt="Modern Apartments" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Sobha Heartland Villa</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Berlin,Germany</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-2.png" alt="Luxury Villas" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Hillside Heaven</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Geona,Italy</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-3.png" alt="Garden Homes" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Island Paradise Villa</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Paris,France</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-4.png" alt="Skyline Towers" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Emerald Coast Manor</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lyon,France</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-1.png" alt="Riverside Residences" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Sobha Heartland</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Berlin,Germany</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-2.png" alt="Premium Flats" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Hillside Heaven</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Geona,Italy</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-3.png" alt="Executive Suites" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Island Paradise Villa</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Paris,France</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                  <div class="recently-added-card">
+                    <img src="./images/property-4.png" alt="City Center Homes" class="recently-added-image">
+                    <div class="recently-added-content">
+                      <h5 class="recently-added-title">Emerald Coast Manor</h5>
+                      <div class="recently-added-rating">
+                        <div class="rating-stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-number">4.8</span>
+                      </div>
+                      <div class="recently-added-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lyon,France</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Arrows -->
+          <!-- <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button> -->
+        </div>
+
+        <!-- Custom Pagination Dots -->
+        <div class="custom-pagination">
+          <div class="pagination-dot active" data-bs-target="#recently-added-Carousel" data-bs-slide-to="0"></div>
+          <div class="pagination-dot" data-bs-target="#recently-added-Carousel" data-bs-slide-to="1"></div>
+          <div class="pagination-dot" data-bs-target="#recently-added-Carousel" data-bs-slide-to="2"></div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      new Swiper('.property-slider', {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 2,
+          },
+          992: {
+            slidesPerView: 3,
+          },
+          1200: {
+            slidesPerView: 4,
+          }
+        }
+      });
+    </script>
+
+
+    <!-- other service -->
+    <section class="service-sec ">
+      <div class="container">
+        <div class="main-service">
+
+          <div class="child-service srvcgap2 ">
+            <div class=" service-content">
+              <h6 class="service-head">Other Service</h6>
+              <h2>We Make Sell Or Rent Your Property Simple and Profitable.</h2>
+              <p>
+                We are the most respected Realestate company in the industry. We deliver
+                extraordinary facility to the customer.
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet consectetur. Et aliquet sed nibh porttitor lacus.
+                Sodales maecenas aliquam dis neque posuere urna. Sodales
+              </p>
+              <button class="btn btn-submit-service mt-3">Submit Property</button>
+            </div>
+          </div>
+          <div class="child-service srvcgap1">
+            <div class="miss-img">
+              <div class="miss-2">
+                <figure><img src="./images/service-section.png" alt=""></figure>
+              </div>
+              <!-- <div class="miss-1">
+                <figure><img src="./images/service-2.png" alt=""></figure>
+              </div> -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- testimonial -->
+    <section class="py-5 bg-light text-center">
+      <div class="container">
+        <p class="text-black testi-head mb-1">Testimonials</p>
+        <h2 class=" testi-subhead mb-5">What Our Customer Says</h2>
+
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row justify-content-center">
+                <div class="col-md-6 mb-4">
+                  <div class="testimonial-wrapper">
+                    <img src="./images/testi-1.png" class="img-fluid testimonial-img" alt="house1">
+                    <div class="testimonial-card">
+                      <p class="testi-para">Lorem ipsum dolor sit amet consec. Mauris a vitae commodo neque viverra
+                        elementum quam turpis morbi. suspendisse orci tristique leo sit eu nunc. </p>
+                      <div class="d-flex align-items-center mt-3">
+                        <img src="./images/testi-1-profile.png" class="profile" alt="profile">
+                        <div>
+                          <h6 class="mb-0">William Jones</h6>
+                          <div class="stars">★★★★★</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                  <div class="testimonial-wrapper">
+                    <img src="./images/testi-2.png" class="img-fluid testimonial-img" alt="house2">
+                    <div class="testimonial-card">
+                      <p class="testi-para">Lorem ipsum dolor sit amet consec. Mauris a vitae commodo neque viverra
+                        elementum quam turpis morbi. suspendisse orci tristique leo sit eu nunc. </p>
+                      <div class="d-flex align-items-center mt-3">
+                        <img src="./images/testi-2-profile.png" class="profile" alt="profile">
+                        <div>
+                          <h6 class="mb-0">Jake Paul</h6>
+                          <div class="stars">★★★★★</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-6 mb-4">
+                  <div class="testimonial-wrapper">
+                    <img src="./images/testi-1.png" class="img-fluid testimonial-img" alt="house3">
+                    <div class="testimonial-card">
+                      <p class="testi-para">Lorem ipsum dolor sit amet consec. Mauris a vitae commodo neque viverra
+                        elementum quam turpis morbi. suspendisse orci tristique leo sit eu nunc. </p>
+                      <div class="d-flex align-items-center mt-3">
+                        <img src="./images/testi-1-profile.png" class="profile" alt="profile">
+                        <div>
+                          <h6 class="mb-0">Anna Smith</h6>
+                          <div class="stars">★★★★★</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                  <div class="testimonial-wrapper">
+                    <img src="./images/testi-2.png" class="img-fluid testimonial-img" alt="house4">
+                    <div class="testimonial-card">
+                      <p class="testi-para">Lorem ipsum dolor sit amet consec. Mauris a vitae commodo neque viverra
+                        elementum quam turpis morbi. suspendisse orci tristique leo sit eu nunc. </p>
+                      <div class="d-flex align-items-center mt-3">
+                        <img src="./images/testi-2-profile.png" class="profile" alt="profile">
+                        <div>
+                          <h6 class="mb-0">Tom Hardy</h6>
+                          <div class="stars">★★★★★</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <!-- <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+          </button> -->
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Companies -->
+    <section class="logo-slider-section">
+      <div class="container">
+        <h5>Trusted by 200+ Companies</h5>
+
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper text-center align-items-center justify-content-between d-flex">
+
+            <!-- Replace these with your actual logos -->
+            <div class="swiper-slide"><img src="./images/company-1.png" alt="Logo 1"></div>
+            <div class="swiper-slide"><img src="./images/company-2.png" alt="Logo 2"></div>
+            <div class="swiper-slide"><img src="./images/company-3.png" alt="Logo 3"></div>
+            <div class="swiper-slide"><img src="./images/company-4.png" alt="Logo 4"></div>
+            <div class="swiper-slide"><img src="./images/company-5.png" alt="Logo 5"></div>
+            <div class="swiper-slide"><img src="./images/company-1.png" alt="Logo 6"></div>
+            <div class="swiper-slide"><img src="./images/company-2.png" alt="Logo 2"></div>
+            <div class="swiper-slide"><img src="./images/company-3.png" alt="Logo 3"></div>
+            <div class="swiper-slide"><img src="./images/company-4.png" alt="Logo 4"></div>
+            <div class="swiper-slide"><img src="./images/company-5.png" alt="Logo 5"></div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- new settler -->
+    <section class="new-settler-section py-3">
+      <div class="container">
+        <div class="row align-items-center justify-content-between">
+          <div class="col-lg-6 col-md-4 mb-4 mb-md-0 ">
+            <h5 class="settler-para">Newsletter To Get Updated The Latest News</h5>
+          </div>
+          <!-- <div class="col-md-4 mb-2">
+            <input type="text" name="email" placeholder="Enter Your Email" id="email">
+          </div> -->
+          <div class="col-lg-6 col-md-4 mb-4 d-flex">
+            <input class="email" type="text" name="email" placeholder="Enter Your Email" id="email">
+            <a href="#" class="custom-btn text-end">SUBSCRIBE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+  </main>
+
+  <!-- footer -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col col-md-4 fast-para">
+          <figure>
+            <img src="./images/nav-logo.....png" alt="">
+          </figure>
+          <p class="footer-para">Lorem ipsum dolor sit amet consectetur. Pharetra ornare aliquet nunc dui in
+            scelerporttitor. Proin
+            ullamcorper.</p>
+          <a href="#"><i class="fa-brands fa-facebook f-link social-icons mb-3 "></i></a>
+          <a href=""><i class="fa-brands fa-instagram f-link social-icons mb-3"></i></a>
+          <a href=""><i class="fa-brands fa-twitter f-link social-icons mb-3"></i></a>
+          <a href="#"><i class="fab fa-youtube social-icons mb-3"></i></a>
+        </div>
+
+        <div class="col col-md-4 second-para">
+          <h6 class="fs-4 text-muted mb-3 head-menu-foot">Useful Links</h6>
+          <a href="#">
+            <p class="text-muted">Home</p>
+            <a href="#">
+              <p class="text-muted">About</p>
+            </a>
+            <a href="#">
+              <p class="text-muted">Service</p>
+            </a>
+            <a href="#">
+              <p class="text-muted">The Team</p>
+            </a>
+            <a href="#">
+              <p class="text-muted">Contact</p>
+            </a>
+        </div>
+        <div class="col col-md-4 third-para">
+          <h6 class="fs-4 text-black mb-3 head-menu-foot">Our Properties</h6>
+          <div class="property-image row d-flex">
+            <!-- <div class="col-md-3"> -->
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-1.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-2.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-3.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-4.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-5.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-6.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-7.png" alt=""></figure>
+            <figure class="col-lg-3 col-md-4 col-sm-6 col-6"><img src="./images/footer-8.png" alt=""></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Bottom Footer Row -->
+  <div class="container">
+    <div class=" row footer-bottom align-items-center py-3">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="mb-0">Copyright ©2024 VeroSpace, All rights reserved</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <a href="#" class="me-3">Term of Service</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!-- aos script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- popper js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+
+  <!-- bootstrap-cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+    integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+    crossorigin="anonymous"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <script src="./bootstrap/bootstrap-5.3.7-dist/js/bootstrap.min.js"></script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+  <script src="./js/home.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jura:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Jura:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jura:wght@300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.login-container {
+  min-height: 100vh;
+}
+.login-head h4 {
+  font-size: 20px;
+  font-family: "Montserrat";
+  margin-bottom: 16px;
+}
+.login-box {
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+.para-1 {
+  font-family: "Inter";
+  font-size: 14px;
+  margin-bottom: 31px;
+}
+.para-2 {
+  font-size: 12px;
+  font-family: "Lato", sans-serif;
+  margin-top: 21px;
+}
+.para-anchr {
+  font-size: 12px;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+}
+.form-control {
+  border-radius: 25px;
+  padding: 10px 20px;
+}
+.login-btn {
+  background-color: #543ad7;
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "Montserrat";
+  border: none;
+  border-radius: 35px;
+  padding: 12px auto;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top:30px;
+}
+.login-btn:hover {
+  background-color: #543ad7;
+}
+.forgot-link {
+  text-align: end;
+  display: block;
+  font-size: 0.9rem;
+  color: #543ad7;
+  text-decoration: none;
+  margin-top: 14px;
+}
+.forgot-link:hover {
+  text-decoration: underline;
+}
